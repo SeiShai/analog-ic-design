@@ -1,0 +1,12 @@
+*.raw
+*.spice
+*.log
+*.out
+*.data
+*.mt0
+*.swp
+*.backup
+*~
+*.bak
+.DS_Store
+Thumbs.db
