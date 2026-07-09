@@ -10,6 +10,7 @@ The goal of this repository is to document my hands-on progress in MOSFET charac
 |---|---|---|
 | `dc_lv_nmos` | DC characterization of a low-voltage NMOS transistor | Completed |
 | `dc_lv_pmos` | DC characterization of a low-voltage PMOS transistor | Completed |
+| `cmos_inverter` | CMOS inverter schematic simulation using Xschem/ngspice with the IHP SG13G2 PDK. | Schematic simulation completed |
 
 ## Repository Structure
 
@@ -69,6 +70,16 @@ Main results:
 - `gds`
 
 For PMOS results, current magnitude was interpreted carefully because SPICE current-reference direction can make PMOS current appear negative. The plotted current magnitude used `abs(i(vd))`.
+
+### `cmos_inverter`
+
+Built a transistor-level CMOS inverter from scratch using `sg13_lv_pmos` and `sg13_lv_nmos`.
+
+Main results:
+
+- DC voltage transfer curve
+- transient switching response
+- transient response with `10f` output load capacitor
 
 ## Tools Used
 
