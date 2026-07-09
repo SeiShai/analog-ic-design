@@ -1,0 +1,31 @@
+* dc_lv_pmos.save
+* Saved signals and MOSFET parameters for LV PMOS DC investigation
+
+.save d g s b
+
+.save i(Vd)
+.save i(Vds)
+.save i(Vgs)
+.save i(Vdd)
+
+.save @n.xm1.nsg13_lv_pmos[ids]
+.save @n.xm1.nsg13_lv_pmos[gm]
+.save @n.xm1.nsg13_lv_pmos[gds]
+.save @n.xm1.nsg13_lv_pmos[gmb]
+
+.save @n.xm1.nsg13_lv_pmos[vgs]
+.save @n.xm1.nsg13_lv_pmos[vds]
+.save @n.xm1.nsg13_lv_pmos[vsb]
+.save @n.xm1.nsg13_lv_pmos[vth]
+.save @n.xm1.nsg13_lv_pmos[vdss]
+
+.save @n.xm1.nsg13_lv_pmos[cgg]
+.save @n.xm1.nsg13_lv_pmos[cgs]
+.save @n.xm1.nsg13_lv_pmos[cgd]
+.save @n.xm1.nsg13_lv_pmos[cgb]
+.save @n.xm1.nsg13_lv_pmos[cdd]
+.save @n.xm1.nsg13_lv_pmos[css]
+.save @n.xm1.nsg13_lv_pmos[cjd]
+.save @n.xm1.nsg13_lv_pmos[cjs]
+
+.save @n.xm1.nsg13_lv_pmos[fug]
